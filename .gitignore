@@ -1,0 +1,10 @@
+# Private keys and certificate packages
+*.key
+*.pfx
+*.p12
+
+# Local credentials and runtime files
+.env
+credentials.ini
+.cert-runtime/
+__pycache__/
